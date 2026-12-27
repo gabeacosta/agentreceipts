@@ -1,5 +1,7 @@
 # agentreceipts
 
+[![tests](https://github.com/gabeacosta/agentreceipts/actions/workflows/tests.yml/badge.svg)](https://github.com/gabeacosta/agentreceipts/actions/workflows/tests.yml)
+
 Local Ed25519-signed **observation receipts** for LLM calls, tool calls, and agent actions.
 
 This project records a canonical, secret-scrubbed observation locally, hashes it, and signs it with a key controlled by the operator. A later verifier can detect whether that signed record was altered after it was produced.
